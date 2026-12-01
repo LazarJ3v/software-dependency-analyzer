@@ -1,4 +1,4 @@
-﻿namespace sda.DTOs
+namespace sda.DTOs
 {
     public class CreatePackageVersionDto
     {
